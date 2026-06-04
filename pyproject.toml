@@ -1,0 +1,11 @@
+[project]
+name = "gh-mcp"
+version = "0.1.0"
+description = "Thin stdio MCP wrapper around the GitHub CLI (gh) that passes long bodies via --body-file to avoid shell-quoting accidents."
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0",
+]
+
+[tool.uv]
+package = false
